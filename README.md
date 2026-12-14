@@ -6,8 +6,8 @@ and a tradeoff I can defend** — not just a demo.
 - 🎓 Final-year Computer Science engineering student at **DAUST** (Dakar American University of
   Science and Technology), Dakar, Senegal — graduating Dec 2027
 - 🛠️ I also build websites and apps for local businesses in Dakar
-- 🔭 Now building: **[Fieldnote](https://github.com/Maxonemon/fieldnote)** — multimodal RAG
-  that answers from charts, diagrams, photos and call audio, not only text
+- 🔭 Now building: **[Fieldnote](https://github.com/Maxonemon/fieldnote)** — multimodal RAG for company research
+  that answers from reports, slide charts and earnings call audio, not only text
 - 🎯 Looking for: junior AI engineer / AI automation roles and internships
 - 📫 [LinkedIn](https://www.linkedin.com/in/maguette-sall)
 
